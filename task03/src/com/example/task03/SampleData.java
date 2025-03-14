@@ -4,7 +4,7 @@ import java.util.Date;
 import java.util.Objects;
 
 public class SampleData {
-    static final long serialVersionUID = 132706691457162967L;
+    private static final long serialVersionUID = 132706691457162967L;
 
     String name;
     int value;
